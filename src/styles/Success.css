@@ -1,0 +1,26 @@
+.success-page {
+  min-height: 100vh;
+  background: #0f0f0f;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ticket-card {
+  width: 500px;
+  background: #1b1b1b;
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+}
+
+.home-btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background: #e50914;
+  color: white;
+  cursor: pointer;
+}

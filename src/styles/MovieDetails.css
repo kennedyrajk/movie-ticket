@@ -1,0 +1,43 @@
+.movie-details {
+  min-height: 100vh;
+  background: #0f0f0f;
+  color: white;
+  padding: 50px;
+}
+
+.movie-container {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.movie-poster {
+  width: 320px;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.movie-info {
+  flex: 1;
+}
+
+.movie-title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.movie-desc {
+  line-height: 1.8;
+  color: #d0d0d0;
+}
+
+.book-ticket-btn {
+  margin-top: 20px;
+  padding: 14px 28px;
+  background: #e50914;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}

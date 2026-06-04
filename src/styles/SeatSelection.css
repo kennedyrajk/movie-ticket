@@ -1,0 +1,62 @@
+.seat-page {
+  min-height: 100vh;
+  background: #0f0f0f;
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+.screen {
+  width: 500px;
+  height: 12px;
+  background: white;
+  margin: 30px auto;
+  border-radius: 20px;
+  box-shadow: 0 0 20px white;
+}
+
+.screen-text {
+  color: #999;
+  margin-bottom: 40px;
+}
+
+.seat-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 60px);
+  gap: 12px;
+  justify-content: center;
+}
+
+.seat {
+  width: 60px;
+  height: 60px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  background: #333;
+  transition: 0.3s;
+}
+
+.seat:hover {
+  transform: scale(1.08);
+}
+
+.seat.selected {
+  background: #00c853;
+}
+
+.summary {
+  margin-top: 40px;
+}
+
+.pay-btn {
+  margin-top: 20px;
+  padding: 15px 35px;
+  background: #e50914;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}

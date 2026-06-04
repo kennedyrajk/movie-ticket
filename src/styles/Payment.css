@@ -1,0 +1,49 @@
+.payment-page {
+  min-height: 100vh;
+  background: #0f0f0f;
+  color: white;
+  padding: 50px;
+}
+
+.payment-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.summary-card {
+  background: #1b1b1b;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+}
+
+.payment-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.payment-option {
+  background: #242424;
+  border: 1px solid #333;
+  padding: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.payment-option:hover {
+  border-color: #e50914;
+}
+
+.confirm-btn {
+  margin-top: 30px;
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 10px;
+  background: #e50914;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}

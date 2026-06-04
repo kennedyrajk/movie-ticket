@@ -1,0 +1,67 @@
+.booking-container {
+  min-height: 100vh;
+  background: #0f172a;
+  color: white;
+  padding: 40px;
+}
+
+.booking-title {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+}
+
+.theatre-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.theatre-card {
+  background: #1e293b;
+  border-radius: 15px;
+  padding: 25px;
+  transition: 0.3s ease;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.theatre-card:hover {
+  transform: translateY(-5px);
+  border-color: #ef4444;
+}
+
+.theatre-name {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.theatre-location {
+  color: #cbd5e1;
+  margin-bottom: 15px;
+}
+
+.show-times {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.time-btn {
+  background: #334155;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.time-btn:hover {
+  background: #ef4444;
+}
+
+.selected-time {
+  background: #ef4444;
+}
